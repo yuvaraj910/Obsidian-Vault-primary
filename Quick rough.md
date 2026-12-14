@@ -18,6 +18,7 @@ now lets tag them to what I have actually spend remember these tags as metadata 
 
 9) Keep the other remaining 38 form 438 as it is and give them the tag "Transit" and the other 38 to mohd shaikh as "Transit" to , rename mohd shaikh to Rapido
 
-10) for All the Transaction to Faheem ahmed , he our local general store,bakery guy I purchase milk , bread , eggs ,etc daily items from him so rename all this transactions as "Local shop" With Daily   
+10) for All the Transaction to Faheem ahmed , he our local general store,bakery guy I purchase milk , bread , eggs ,etc daily items from him so rename all this transactions as "Local shop" With "Groceries" tag with  " Daily Groceries " Subtag 
+      
 
 after this tell me the remaining untagged
