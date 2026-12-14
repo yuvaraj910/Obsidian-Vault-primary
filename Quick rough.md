@@ -10,14 +10,14 @@ now lets tag them to what I have actually spend remember these tags as metadata 
 
 5) All transactions including 500 atm cash withdrawl , sahill maniram transaction 200(from the 438 of transits) to railways All comes under one tag "Trip" and subtag "Kalsubai Trip"
 
-6)the 500 to sifran was actually A korean baggy I purchased So rename it as "Wardrobe addition" and tag "Clothing expenses"
+6) the 500 to sifran was actually A korean baggy I purchased So rename it as "Wardrobe addition" and tag "Clothing expenses"
 
-7)Snapmint payment was for the EMI for a earbuds I purchased it is a 3-month emi keep the name snapmint and Give tag "Pay Later Services"
+7) Snapmint payment was for the EMI for a earbuds I purchased it is a 3-month emi keep the name snapmint and Give tag "Pay Later Services"
 
-8)From 438 , 200 was for trip I have already tagged that now from remaining 238 , 200 was "Transit Bill" (BEST-the 200 paid on 8 december to brihanmumbai Electric supply and Transport) I have to pay this bill every month Give this the tag of "Bills" also the VI prepaid rename it as " Internet bill(Vi) " and give the same tag as "Bill"
+8) From 438 , 200 was for trip I have already tagged that now from remaining 238 , 200 was "Transit Bill" (BEST-the 200 paid on 8 december to brihanmumbai Electric supply and Transport) I have to pay this bill every month Give this the tag of "Bills" also the VI prepaid rename it as " Internet bill(Vi) " and give the same tag as "Bill"
 
 9) Keep the other remaining 38 form 438 as it is and give them the tag "Transit" and the other 38 to mohd shaikh as "Transit" to , rename mohd shaikh to Rapido
 
-10) All the Transaction to Faheem ahmed
+10) for All the Transaction to Faheem ahmed , he our local general store,bakery guy so rename it as Local shop  
 
 after this tell me the remaining untagged
