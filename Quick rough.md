@@ -1,4 +1,5 @@
 now lets tag them to what I have actually spend remember these tags as metadata for transactions
+rename all " pritm pritm " to Pritam he is my friend  
 
 1) loan - took them 3 people - total of 3 three was 10000(shraddha news agency), 500 pritam , 400 other = 11900 , 5900 paid remaining 5000 - due this month end
 
