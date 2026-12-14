@@ -20,6 +20,6 @@ now lets tag them to what I have actually spend remember these tags as metadata 
 
 10) for All the Transaction to Faheem ahmed or noory bakery (Both are same guy) , he our local general store,bakery guy I purchase milk , bread , eggs ,etc daily items from him so rename all this transactions as "Local shop" With "Groceries" tag with  " Daily Groceries " Subtag 
 11) Give the salman hair cutting salon rename to "Salon" only and count it all as one transaction
-12) The 69 rupees google play is actually my  " Apple music Subscription " give this a 
+12) The 69 rupees google play is actually my  " Apple music Subscription " give this a tag of " Subscriptions "
 
 after this tell me the remaining untagged
