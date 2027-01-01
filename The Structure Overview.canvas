@@ -28,7 +28,7 @@
 		{"id":"troubleshooting-template","type":"file","file":"Reuse block/Templates/Troubleshooting guide by me.md","x":1495,"y":2085,"width":315,"height":245,"color":"6"},
 		{"id":"resource-template","type":"file","file":"Reuse block/Templates/Resource template.md","x":1830,"y":1810,"width":375,"height":245,"color":"6"},
 		{"id":"weekly-template","type":"file","file":"Reuse block/Templates/Weekly Study time records Template.md","x":1830,"y":2085,"width":375,"height":245,"color":"6"},
-		{"id":"inbox","type":"file","file":"Inbox/Inbox.md","x":-575,"y":700,"width":450,"height":170,"color":"3"},
+		{"id":"inbox","type":"file","file":"Inbox.md","x":-575,"y":700,"width":450,"height":170,"color":"3"},
 		{"id":"sorting","type":"file","file":"Sorting System.md","x":-575,"y":900,"width":450,"height":170,"color":"3"},
 		{"id":"root-note","type":"text","text":"Root-level notes group here for clarity; these files live directly in the vault root.","x":-575,"y":530,"width":450,"height":130},
 		{"id":"start-here","type":"file","file":"The Start/Start Here.md","x":325,"y":250,"width":450,"height":250,"color":"5"},

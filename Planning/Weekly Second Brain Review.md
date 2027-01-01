@@ -1,7 +1,7 @@
 # Weekly Second Brain Review
 
 **Run:** Saturdays at 11 PM (local time)  
-**Related:** [[Sorting System]] · [[Planning/2026-11-01 - My Weekly System|Weekly timetable]] · [[Planning/to do list/To do lists|To-do list index]]
+**Related:** [[Sorting System]] · [[Planning/2026-11-01 - My Weekly System.excalidraw|Weekly timetable]] · [[Planning/to do list/To do lists|To-do list index]]
 
 ## 1. Update and Audit Obsidian
 

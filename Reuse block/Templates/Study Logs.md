@@ -23,9 +23,9 @@ I'd use four primary types of logs.
 
 Location:
 
-`05 - Development Logs/Study Logs/`
+`LOGS/`
 
-Record the sessions you actually complete.
+Record the sessions you actually complete. Use an ISO date in new standalone log filenames, for example `2026-10-15 - Python Study.md`.
 
 Example file: `2026-10-15.md`
 
@@ -51,6 +51,7 @@ Example file: `2026-10-15.md`
 - Nested dictionary access.
 
 ### Next session
+```
 - Practice nested dictionaries.
 
 ---

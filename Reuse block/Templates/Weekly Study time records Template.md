@@ -1,5 +1,7 @@
 # Weekly Study Summary
 
+> Example values only. Replace them with a real review record before use.
+
 Period: 12–18 October 2026
 
 ## Total Study Time

@@ -5,7 +5,9 @@ status: resolved
 date: 2026-10-15
 ---
 
-# ModuleNotFoundError
+> Example only. Replace the sample error, environment, and solution with the facts from the real incident.
+
+# Example: ModuleNotFoundError
 
 ## Error Message
 
@@ -36,3 +38,4 @@ What actually caused the error?
 
 ```powershell
 python -m pip install package-name
+```

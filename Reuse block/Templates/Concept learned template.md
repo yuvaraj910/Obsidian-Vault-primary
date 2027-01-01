@@ -22,3 +22,4 @@ When and why would I use it?
 
 ```python
 # Example syntax
+```

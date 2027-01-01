@@ -85,13 +85,13 @@ Use these existing locations as the primary homes:
 | Business/AI Creator Business/ | Existing home for the AI creator business model and its related business strategy. Keep it there; do not duplicate it in Projects/. |
 | AI Second Brain/ | Existing home for vault audits and AI second-brain architecture notes. |
 | Resources/ and Resources/Youtube/ | External sources and notes about them. Preserve the existing Youtube spelling. |
-| workflows/ | Existing coding and learning execution notes: [[workflows/Daily Workflow]], [[workflows/Daily Task Completion]], and [[workflows/Weekly Completions and Documentation]]. Leave these files here. |
+| workflows/ | Existing coding and learning execution notes: [[workflows/Daily Workflow]], [[workflows/Daily Task Completion]], [[workflows/Weekly Completions and Documentation]], and [[workflows/Kaizen%20Day Workflow]]. Leave these files here. |
 | Planning/ and Planning/to do list/ | Weekly timetable, Second Brain review, and actionable task lists. |
 | LOGS/ | Human-written dated records of study, development, errors, and experiments. Preserve the uppercase folder name. |
 | Reuse block/Templates/ | Optional reusable note structures. |
 | Databases/ | Protected application/database area; follow Section B. |
 
-Knowledge/ and Projects/ remain homes for reusable concepts and project material. Planning/ holds the personal weekly timetable, Second Brain review, and actionable tasks; Planning/to do list/ groups task lists. The existing workflows/ notes cover daily learning, daily task completion, and weekly coding completion/documentation; keep them there and do not duplicate them in Planning/. No Archive/, AI/, Career/, Programming/, or subject-specific folders were created. Create additional subfolders only when real content needs grouping and the task permits it. .obsidian/, .stfolder/, and .trash/ are operational/retention areas, not destinations for ordinary notes.
+Knowledge/ and Projects/ remain homes for reusable concepts and project material. Projects/ currently has project folders for Manacritic and Voice assistant; check them before creating another folder for an existing project. Planning/ holds the personal weekly timetable, Second Brain review, and actionable tasks; Planning/to do list/ groups task lists. The existing workflows/ notes cover daily learning, daily task completion, weekly coding completion/documentation, and Kaizen Day; keep them there and do not duplicate them in Planning/. No Archive/, AI/, Career/, Programming/, or subject-specific folders were created. Create additional subfolders only when real content needs grouping and the task permits it. .obsidian/, .stfolder/, and .trash/ are operational/retention areas, not destinations for ordinary notes.
 
 ## G. AI Agents and Instruction Files
 
@@ -103,7 +103,7 @@ Knowledge/ and Projects/ remain homes for reusable concepts and project material
 
 ## H. Indexes and Maintenance
 
-- The Start/Start Here.md, Memori/Memory.md, Memori/Q Notes/quick notes.md, Resources/Resources.md, and Reuse block/Obsidian Notes Template.md are existing navigation notes. Planning/ contains the Second Brain review checklist, dated timetable, and task lists; workflows/ contains the daily learning, daily task completion, and weekly coding completion procedures. Update an existing index only when the task explicitly authorizes that update; otherwise leave it intact and propose the link separately.
+- The Start/Start Here.md, Memori/Memory.md, Memori/Q Notes/quick notes.md, Resources/Resources.md, and Reuse block/Obsidian Notes Template.md are existing navigation notes. Planning/ contains the Second Brain review checklist, dated timetable, and task lists; workflows/ contains daily learning, daily task completion, weekly coding completion, and Kaizen Day procedures. Update an existing index only when the task explicitly authorizes that update; otherwise leave it intact and propose the link separately.
 - Do not move existing notes simply because this structure suggests a better category. Record a migration proposal and wait for approval.
 - Review Inbox.md and Memori/Q Notes/Temporary.md by deciding one item at a time: keep, promote, merge, or propose archive. Do not automatically delete, archive, or bulk-move.
 - Keep project notes with their project; link to a durable concept or source instead of copying it.

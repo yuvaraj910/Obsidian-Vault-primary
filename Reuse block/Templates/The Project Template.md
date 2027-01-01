@@ -3,7 +3,6 @@ type: project
 status: planning
 priority: medium
 created: "{{date}}"
-updated: "{{date}}"
 project_type:
 tech_stack: []
 tags:
@@ -116,3 +115,4 @@ project/
 ├── data/
 ├── README.md
 └── requirements.txt
+```

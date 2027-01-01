@@ -55,7 +55,7 @@ Capture first. Sort when useful. Keep what helps. ^b6989m4a
 ## Element Links
 2tj3xuSI: obsidian://open?vault=Primary&file=Memori%2FQ%20Notes%2Fquick%20notes.md
 
-iv95GGlb: obsidian://open?vault=Primary&file=Inbox%2FInbox.md
+iv95GGlb: obsidian://open?vault=Primary&file=Inbox.md
 
 Q3W4GjDV: obsidian://open?vault=Primary&file=Planning%2Fto%20do%20list%2FTo%20do%20lists.md
 

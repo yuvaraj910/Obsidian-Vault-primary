@@ -1,4 +1,6 @@
 
+# Current Weaknesses
+
 1. NOT EXECUTING
 2. **Inconsistency - very high priority** 
 3. **Overanalysis - A philosophical problem**

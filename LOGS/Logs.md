@@ -9,7 +9,7 @@
 - [[29 october 2026]]
 - [[30 october 2026]]
 - [[31 october 2026]]
-- [[LOGS/Daily logs/WEEK 4 OCt/1 november 2026]]
+- [[LOGS/Daily logs/WEEK 1 NOV/1 November 2026]]
 
 ## Sessions
 

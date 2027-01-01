@@ -17,7 +17,7 @@ Use this guide to choose one primary home for a new note. For vault-wide safety,
 | Unclassified capture | Root Inbox.md. There is no Memori/Q Notes/Inbox path. |
 | Short note with a known topic | Existing topical note in Memori/Q Notes/; use Temporary.md only for intentionally temporary material that will be reviewed. |
 | Durable concept or reusable technical explanation | Knowledge/ (created for this system; no subject subfolders yet). |
-| Active or completed software, hardware, homelab, or learning project | Projects/<Project Name>/ (create the project folder when a real project needs a home; no project subfolders currently exist). |
+| Active or completed software, hardware, homelab, or learning project | Projects/<Project Name>/ (create a folder when a real project needs a home; existing project folders include Manacritic/ and Voice assistant/). |
 | AI creator business strategy | Existing Business/AI Creator Business/. Do not copy it into Projects/. |
 | Personal memory, career plan, or private long-term plan | Memori/; keep Memori/Memory.md as its overview. |
 | External source or annotated reference | Resources/; YouTube notes belong in existing Resources/Youtube/. |
@@ -99,7 +99,7 @@ A research synthesis is your own explanation, not a second copy of the sources. 
 - **Project:** an outcome requiring multiple related actions and project-specific records. Use Projects/<Project Name>/ once the work is real.
 - **Reference note:** information to consult later, not a task or process. Use Knowledge/, Resources/, or Memori/ according to its purpose.
 
-The existing workflows/ notes cover coding and learning execution and completion. Planning/ holds the weekly timetable, Second Brain review checklist, vault-maintenance procedures, and task lists. Keep the two weekly reviews distinct: the Planning checklist reviews the Second Brain; the workflows checklist reviews coding work and project documentation. Keep tasks in the existing task system, and link a task to its project where useful. The sorting guide itself is a procedure and remains at the existing root path Sorting System.md.
+The existing workflows/ notes cover daily learning, daily task completion, weekly coding completion/documentation, and Kaizen Day. Planning/ holds the weekly timetable, Second Brain review checklist, vault-maintenance procedures, and task lists. Keep the two weekly reviews distinct: the Planning checklist reviews the Second Brain; the workflows checklist reviews coding work and project documentation. Keep tasks in the existing task system, and link a task to its project where useful. The sorting guide itself is a procedure and remains at the existing root path Sorting System.md.
 
 ## F. Personal Planning and Decisions
 
